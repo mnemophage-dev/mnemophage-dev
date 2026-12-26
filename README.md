@@ -1,7 +1,3 @@
-<p align="right"><sub><b>mnemophage · mnemophagy</b></sub></p>
-
----
-
 ### **mnemophage** `/ˈnɛmoʊˌfeɪdʒ/`
 #### Noun (*plural* **mnemophages**)
 
